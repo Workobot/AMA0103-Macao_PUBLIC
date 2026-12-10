@@ -1,0 +1,74 @@
+{
+  "entries": {
+    "[\"Macao\",\"amenidades\",\"ZC1\"]": {
+      "pose": {
+        "pitch": 0,
+        "yaw": 0,
+        "fov": 90
+      },
+      "signature": "90e11a71d8ed86598263e11849f44abaf8522793f8ce1cc0b54a361bef6c322e",
+      "outputSize": 154259,
+      "outputMtime": 1796923583448.338
+    },
+    "[\"Macao\",\"amenidades\",\"ZC2\"]": {
+      "pose": {
+        "pitch": 0,
+        "yaw": 0,
+        "fov": 101
+      },
+      "signature": "d0ca854002e6842eaab79a98282977e18ef887a42075415011987839a5380abc",
+      "outputSize": 164531,
+      "outputMtime": 1796923587572.652
+    },
+    "[\"Macao\",\"amenidades\",\"ZC3\"]": {
+      "pose": {
+        "pitch": 0,
+        "yaw": 119,
+        "fov": 90
+      },
+      "signature": "5263eddea65d87e42cb563c21e47f7036c72e4a9548947ad8a83fd004a37caac",
+      "outputSize": 150610,
+      "outputMtime": 1796923597074.255
+    },
+    "[\"Macao\",\"amenidades\",\"ZC4\"]": {
+      "pose": {
+        "pitch": 0,
+        "yaw": 3,
+        "fov": 95
+      },
+      "signature": "fd89415497f628ba8e9cbf2d8ab3a5133b9fbe8d0d470c90e57d84d6b5fe8b0b",
+      "outputSize": 164228,
+      "outputMtime": 1796923612064.9128
+    },
+    "[\"Macao\",\"amenidades\",\"ZC5\"]": {
+      "pose": {
+        "pitch": 0,
+        "yaw": -3,
+        "fov": 99
+      },
+      "signature": "bfe9c39a8120ccdf88a4e93746ee02dc778f46fecc3340c45659a69705d98470",
+      "outputSize": 255080,
+      "outputMtime": 1796923624306.691
+    },
+    "[\"Macao\",\"amenidades\",\"ZC6\"]": {
+      "pose": {
+        "pitch": 0,
+        "yaw": 7,
+        "fov": 98
+      },
+      "signature": "6f7a9ad9f48192cee989e5e70a7b98a5d0ae9ee6742843b6c3e6af46eae996b4",
+      "outputSize": 224645,
+      "outputMtime": 1796923630624.9343
+    },
+    "[\"Macao\",\"amenidades\",\"ZC7\"]": {
+      "pose": {
+        "pitch": 0,
+        "yaw": 9,
+        "fov": 92
+      },
+      "signature": "61235012f2015c03ebb6f532b53389075f2db7c03ceea59b5b3c894edbb6c88c",
+      "outputSize": 192876,
+      "outputMtime": 1796923636372.036
+    }
+  }
+}
